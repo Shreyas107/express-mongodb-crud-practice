@@ -1,0 +1,253 @@
+{
+	"info": {
+		"_postman_id": "fb9e2e17-b0e6-4785-8000-92bd1bad26aa",
+		"name": "Emp-Dept Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "14138437",
+		"_collection_link": "https://crimson-station-111204.postman.co/workspace/Sunbeam_Internship~9942bd57-8839-47e2-b2bd-9da40c9f6fdd/collection/14138437-fb9e2e17-b0e6-4785-8000-92bd1bad26aa?action=share&source=collection_link&creator=14138437"
+	},
+	"item": [
+		{
+			"name": "Employee",
+			"item": [
+				{
+					"name": "get all employees",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/emp/all",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"emp",
+								"all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "add new employee",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"firstName\": \"s\",\r\n    \"lastName\": \"j\",\r\n    \"email\": \"ssj\",\r\n    \"phone\": \"12093357\",\r\n    \"salary\": 60000,\r\n    \"position\": \"software developer\",\r\n    \"hireDate\": \"2023-10-11\",\r\n    \"department\": \"691d29c7ee723c397d18a513\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/emp/add",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"emp",
+								"add"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all employees in a department",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/emp/691d29c7ee723c397d18a513",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"emp",
+								"691d29c7ee723c397d18a513"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update an employee by its id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"firstName\": \"Roberto\",\r\n    \"lastName\": \"Miller\",\r\n    \"email\": \"robert.miller@example.com\",\r\n    \"phone\": \"9988776655\",\r\n    \"salary\": 80000\r\n   \r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/emp/update/691d2a46ee723c397d18a51c",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"emp",
+								"update",
+								"691d2a46ee723c397d18a51c"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete an employee by its id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/emp/delete/691dd937a5ff1d5a40b483b5",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"emp",
+								"delete",
+								"691dd937a5ff1d5a40b483b5"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Department",
+			"item": [
+				{
+					"name": "add new department",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"departmentName\": \"Human Resources\",\r\n  \"code\": \"HR\",\r\n  \"description\": \"Manages employee relations, hiring, and onboarding\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/dept/add",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"dept",
+								"add"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get all departments",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/dept/all",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"dept",
+								"all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update a department by its id",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"departmentName\": \"Human Resources\",\r\n    \"code\": \"HR\",\r\n    \"description\": \"Manages employee relations, hiring, and onboarding\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{URL}}/dept/update/691d29e4ee723c397d18a515",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"dept",
+								"update",
+								"691d29e4ee723c397d18a515"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "delete a department by its id",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{URL}}/dept/delete/691ddb2ac395fb7bdc153aa8",
+							"host": [
+								"{{URL}}"
+							],
+							"path": [
+								"dept",
+								"delete",
+								"691ddb2ac395fb7bdc153aa8"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "URL",
+			"value": ""
+		}
+	]
+}
